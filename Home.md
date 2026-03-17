@@ -12,6 +12,7 @@ Mia G. (@msgonza4): Security & DevOps Lead. Responsible for Workload Identity Fe
 Terrel E. (@telliottks44): Infrastructure & Cloud Architect. Responsible for GCP project initialization, API ecosystem management, and Firestore database architecture.
 
 **Wiki Navigation**
+
 [GCP Service Inventory](https://www.google.com/search?q=./GCP-Service-Inventory&authuser=1) - A detailed look at the 30+ enabled APIs and IaaS foundations.
 
 [Security & IAM Deep Dive](https://www.google.com/search?q=./Security-and-IAM&authuser=1) - Technical details on the Workload Identity Federation "Handshake."
