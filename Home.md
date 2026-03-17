@@ -12,7 +12,7 @@ To engineer a secure, loosely coupled, and automated "Sentinel" that utilizes Go
 
 Mia G. (@msgonza4): Security & DevOps Lead. Responsible for Workload Identity Federation, GitHub Actions CI/CD pipelines, and IAM policy hardening.
 
-Terrel E. (@telliottks44): Infrastructure & Cloud Architect. Responsible for GCP project initialization, API ecosystem management, and Firestore database architecture.
+Terrel E. (@T-Elliott01): Infrastructure & Cloud Architect. Responsible for GCP project initialization, API ecosystem management, and Firestore database architecture.
 
 ****Wiki Navigation****
 
