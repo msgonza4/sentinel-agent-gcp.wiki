@@ -4,7 +4,7 @@ The most critical security feature of the UIW Sentinel Agent is the elimination 
 
 **Workload Identity Federation**
 
-Instead of storing high-risk JSON keys in GitHub Secrets, we implemented Workload Identity Federation. This allows GitHub Actions to request short-lived access tokens directly from Google Cloud.
+   Instead of storing high-risk JSON keys in GitHub Secrets, we implemented Workload Identity Federation. This allows GitHub Actions to request short-lived access tokens directly from Google Cloud.
 
 **Technical Configuration:**
 
@@ -18,4 +18,4 @@ Instead of storing high-risk JSON keys in GitHub Secrets, we implemented Workloa
 
 **Least Privilege Principle**
 
-The sentinel-bot service account is strictly limited to the roles necessary for deployment and AI processing, reducing the blast radius in the event of a repository compromise.
+   The sentinel-bot service account is strictly limited to the roles necessary for deployment and AI processing, reducing the blast radius in the event of a repository compromise.
