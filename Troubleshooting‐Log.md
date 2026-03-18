@@ -27,3 +27,6 @@ This page documents the technical hurdles encountered during the Infrastructure 
 * The Cause: Mismatch between the Project Number and the Project ID in the .yml configuration.
 
 * The Fix: Updated the deployment script to use the unique Project Number (330110560042) for the Workload Identity Provider string.
+
+
+During Phase 1, we initially encountered a 'Merging Blocked' status due to Branch Protection Rules. While this is a critical security control for production environments (preventing unauthorized code injection), we temporarily adjusted the requirements to 'Zero Approvals' to accelerate our initial infrastructure build-out while maintaining the use of Pull Requests for version control.
