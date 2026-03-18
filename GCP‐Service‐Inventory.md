@@ -26,3 +26,15 @@ Even though we utilize serverless tools like Cloud Run, the following Infrastruc
 * Identity: Workload Identity Federation (IAM)
 
 * Messaging: Pub/Sub (Asynchronous communication)
+
+**Advanced AI & Machine Learning (Updated)**
+
+The "Intelligence" layer has been upgraded to professional-grade Vertex AI tools.
+
+* Vertex AI Platform (aiplatform.googleapis.com): The central hub for our Agentic workflow and model management.
+
+* Cloud Opus 4.6 (Model): The high-reasoning LLM used for deep text analysis and threat detection.
+
+* Vertex AI Model Registry: Used to version our "Spec" and monitor the model for drift.
+
+* Generative AI Studio: Utilized for rapid testing and fine-tuning of the Sentinel’s security-focused system instructions.
