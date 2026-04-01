@@ -33,3 +33,9 @@ Per professor feedback regarding Spec-Driven Development, our security model now
 * The System Spec: A locked configuration file that defines the "Source of Truth" for the agent's behavior.
 
 * Drift Prevention: By using the Vertex AI Model Registry, we ensure that the model’s reasoning remains within the security parameters defined in the Spec, preventing unauthorized "logic drift" or malicious prompt injections.
+
+
+
+Phase 2 Validation: Least Privilege Verification
+On 4/1/2026, the team transitioned from the roles/editor primitive to granular RBAC roles. A connectivity test was executed via GitHub Actions to verify that the sentinel-bot identity could successfully authenticate and interact with the Vertex AI Platform under the restricted roles/aiplatform.user scope.
+Result: SUCCESS. Handshake maintained; Attack surface reduced.
