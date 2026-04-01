@@ -38,3 +38,14 @@ Issue: Service account sentinel-bot was found to have the roles/editor primitive
 Risk: Excessive permissions (violation of Least Privilege) increased the project's attack surface.
 
 Resolution: Performed IAM Hardening by stripping the Editor role and replacing it with granular roles: aiplatform.user, datastore.user, and run.admin. This aligns with NIST RMF control AC-6 (Least Privilege).
+
+
+✅ Phase 2 Validation: Least Privilege Transition (Success)
+
+Status: Completed verification of Keyless OIDC Handshake.
+
+Hardening: Successfully removed roles/editor from sentinel-bot and replaced it with roles/aiplatform.user.
+
+Test Result: GitHub Action phase2-iam-test.yml returned a Success status, confirming that the agent can perform AI reasoning under restricted permissions.
+
+Compliance: This satisfies the principle of Least Privilege and validates our secure identity federation strategy.
