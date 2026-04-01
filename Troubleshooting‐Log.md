@@ -30,3 +30,11 @@ This page documents the technical hurdles encountered during the Infrastructure 
 
 
 During Phase 1, we initially encountered a 'Merging Blocked' status due to Branch Protection Rules. While this is a critical security control for production environments (preventing unauthorized code injection), we temporarily adjusted the requirements to 'Zero Approvals' to accelerate our initial infrastructure build-out while maintaining the use of Pull Requests for version control.
+
+Security Audit Observation: Phase 2 Initialization"
+
+Issue: Service account sentinel-bot was found to have the roles/editor primitive role.
+
+Risk: Excessive permissions (violation of Least Privilege) increased the project's attack surface.
+
+Resolution: Performed IAM Hardening by stripping the Editor role and replacing it with granular roles: aiplatform.user, datastore.user, and run.admin. This aligns with NIST RMF control AC-6 (Least Privilege).
