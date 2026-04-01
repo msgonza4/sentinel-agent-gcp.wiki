@@ -31,3 +31,11 @@ Following professor feedback, we are implementing a Continuous Monitoring strate
 * Drift Detection: We will use the Vertex AI Model Registry to compare real-time agent outputs against our original "System Spec."
 
 * Automated Auditing: Any deviation (drift) from the security specification will be logged in Cloud Logging for immediate review.
+
+
+Phase 2: Spec-Driven Integrity (NIST SA-17)
+To ensure the Sentinel Agent operates within its intended security boundary, we have implemented a System Specification. This spec serves as the "Ground Truth" for auditing.
+
+Integrity Check: If the Agent's reasoning output contradicts the Prohibited Actions in the Spec, it is logged as a Security Regression.
+
+Drift Monitoring: We will periodically run "Test Phishing Sets" through the agent and compare the threat_score against the Spec to ensure consistency over time.
