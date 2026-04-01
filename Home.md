@@ -4,7 +4,7 @@ Welcome to the official technical wiki for the UIW Sentinel Agent. This project 
 
 **Mission Statement**
 
-To engineer an autonomous, Agentic "Sentinel" that utilizes Vertex AI (Cloud Opus 4.6) to proactively identify security threats and suspicious sentiment. Our architecture prioritizes Spec-Driven Development to prevent model drift while maintaining high-security standards through keyless Workload Identity Federation.
+To engineer an autonomous, Agentic "Sentinel" that utilizes Gemini 2.0 Pro via Vertex AI for native multi-modal threat analysis. Our architecture prioritizes Spec-Driven Development to prevent model drift while maintaining high-security standards through keyless Workload Identity Federation.
 
 **The Team**
 
